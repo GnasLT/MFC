@@ -135,9 +135,15 @@ int CDemoView::OnCreate(LPCREATESTRUCT lpCreateStruct)
 		this, IDC_STATIC3);
 	type.ShowWindow(SW_SHOW);
 
+	list1.Create(WS_CHILD | WS_VISIBLE | CBS_DROPDOWN,
+		CRect(50, 190, 170, 250),
+		this, IDC_COMBO);
+
 	CString str;
 	str.Format(_T("Line"));
 	list1.AddString(str);
+
+	list1.SetCurSel(0);
 
 	str.Format(_T("Rectangle"));
 	list1.AddString(str);
@@ -145,9 +151,6 @@ int CDemoView::OnCreate(LPCREATESTRUCT lpCreateStruct)
 	str.Format(_T("Circle"));
 	list1.AddString(str);
 
-	list1.Create(WS_CHILD | WS_VISIBLE,
-		CRect(50, 190, 150, 250),
-		this, IDC_LIST);
 	list1.ShowWindow(SW_SHOW);
 
 	para1.Create(_T(" Param_1"),

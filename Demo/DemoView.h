@@ -14,7 +14,7 @@ constexpr UINT IDC_EDIT2{ 105 };
 constexpr UINT IDC_EDIT3{ 106 };
 constexpr UINT IDC_EDIT4{ 107 };
 
-constexpr UINT IDC_LIST{ 108 };
+constexpr UINT IDC_COMBO{ 108 };
 
 constexpr UINT IDC_BUTTON1{ 109 };
 constexpr UINT IDC_BUTTON2{ 110 };
@@ -52,7 +52,7 @@ public:
 private :
 	CButton btndraw, btnrecords, group;
 	CEdit ename, epara1, epara2;
-	CListBox list1;
+	CComboBox list1;
 	CStatic name, type, para1, para2;
 protected:
 
